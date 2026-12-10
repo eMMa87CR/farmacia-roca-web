@@ -19,9 +19,9 @@ Abrir `index.html` con doble clic, o servir la carpeta: `python3 -m http.server 
 
 Al cambiar `styles.css` o `main.js`, actualizar `?v=AAAAMMDD` en `index.html`.
 
-## Agendar y consultas
+## Consultas
 
-Los dos formularios de Contacto no envían datos a ningún servidor: arman el texto y abren WhatsApp (297 621-1211) para que la persona lo envíe. "Agendar" pide control de presión o glucemia con día y franja horaria (sábado 9 a 15, domingo cerrado); el turno se confirma por WhatsApp. Sin JavaScript, el botón abre el chat sin texto.
+El formulario de consulta no envía datos a ningún servidor: arma el texto y abre WhatsApp (0297 432-6435) para que la persona lo envíe. Sin JavaScript, el formulario abre el chat con el texto escrito.
 
 ## Espacios reservados
 

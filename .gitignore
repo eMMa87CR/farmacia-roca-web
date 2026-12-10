@@ -4,3 +4,10 @@ Thumbs.db
 *.log
 .env
 .env.*
+
+# Herramientas locales de diseño (no se publican)
+.claude/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/config.local.json
+.impeccable/hook.cache.json

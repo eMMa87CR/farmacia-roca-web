@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "title": "Design System: Farmacia Roca",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Marino Roca",
+        "canonical": "#0f2d4a",
+        "tonalRamp": [
+          "#182635",
+          "#22405d",
+          "#295d8e",
+          "#2b79c4",
+          "#5495d4",
+          "#8cb3d9",
+          "#bed1e4",
+          "#eef2f6"
+        ]
+      },
+      "navy-osc": {
+        "role": "primary",
+        "displayName": "Marino Noche",
+        "canonical": "#0a2238",
+        "tonalRamp": [
+          "#172736",
+          "#21415f",
+          "#275e91",
+          "#277bc8",
+          "#5097d7",
+          "#8ab4db",
+          "#bdd2e5",
+          "#eef2f6"
+        ]
+      },
+      "azul": {
+        "role": "secondary",
+        "displayName": "Azul Acción",
+        "canonical": "#1a5f9e",
+        "tonalRamp": [
+          "#162736",
+          "#204160",
+          "#255e93",
+          "#257ccb",
+          "#4e97d9",
+          "#89b4dc",
+          "#bdd2e5",
+          "#eef2f6"
+        ]
+      },
+      "azul-hover": {
+        "role": "secondary",
+        "displayName": "Azul Acción Hundido",
+        "canonical": "#134b7e",
+        "tonalRamp": [
+          "#162737",
+          "#1f4161",
+          "#235e94",
+          "#237ccd",
+          "#4c97db",
+          "#88b5dd",
+          "#bcd2e6",
+          "#eef2f7"
+        ]
+      },
+      "celeste": {
+        "role": "tertiary",
+        "displayName": "Celeste Aire",
+        "canonical": "#eaf4fb",
+        "tonalRamp": [
+          "#172935",
+          "#21455e",
+          "#286590",
+          "#2986c6",
+          "#52a0d6",
+          "#8bb9da",
+          "#bed4e4",
+          "#eef3f6"
+        ]
+      },
+      "celeste-2": {
+        "role": "tertiary",
+        "displayName": "Celeste Línea",
+        "canonical": "#d7e9f6",
+        "tonalRamp": [
+          "#182934",
+          "#24445c",
+          "#2b648c",
+          "#2f84c1",
+          "#579ed1",
+          "#8eb8d7",
+          "#bfd4e3",
+          "#eff3f6"
+        ]
+      },
+      "celeste-borde": {
+        "role": "tertiary",
+        "displayName": "Celeste Borde",
+        "canonical": "#bcd7ec",
+        "tonalRamp": [
+          "#1a2833",
+          "#274359",
+          "#316186",
+          "#3780b8",
+          "#5e9bca",
+          "#92b7d3",
+          "#c1d3e1",
+          "#eff3f6"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#12212f",
+        "tonalRamp": [
+          "#1c2730",
+          "#2c4054",
+          "#3a5d7e",
+          "#447aab",
+          "#6995bf",
+          "#99b3cc",
+          "#c4d2de",
+          "#f0f2f5"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Tinta Suave",
+        "canonical": "#4a5a68",
+        "tonalRamp": [
+          "#23262a",
+          "#384047",
+          "#4f5d69",
+          "#64798b",
+          "#8495a4",
+          "#a9b3bc",
+          "#ccd1d6",
+          "#f1f2f3"
+        ]
+      },
+      "borde-campo": {
+        "role": "neutral",
+        "displayName": "Gris Campo",
+        "canonical": "#6f8aa0",
+        "tonalRamp": [
+          "#22272b",
+          "#374149",
+          "#4c5d6b",
+          "#607a90",
+          "#8096a8",
+          "#a7b4be",
+          "#cbd2d7",
+          "#f1f2f3"
+        ]
+      },
+      "verde": {
+        "role": "status",
+        "displayName": "Verde Abierto",
+        "canonical": "#1b7443",
+        "tonalRamp": [
+          "#183425",
+          "#245c3d",
+          "#2c8b57",
+          "#30c071",
+          "#58d08e",
+          "#8ed7af",
+          "#c0e3cf",
+          "#eff6f2"
+        ]
+      },
+      "ambar": {
+        "role": "status",
+        "displayName": "Ámbar Cierra Pronto",
+        "canonical": "#9a4a12",
+        "tonalRamp": [
+          "#382315",
+          "#633a1c",
+          "#98511f",
+          "#d3681c",
+          "#e08647",
+          "#e0aa85",
+          "#e7cdbb",
+          "#f7f1ee"
+        ]
+      },
+      "rojo": {
+        "role": "status",
+        "displayName": "Rojo Corazón",
+        "canonical": "#b8322a",
+        "tonalRamp": [
+          "#341a18",
+          "#5c2724",
+          "#8c312c",
+          "#c0372f",
+          "#d15e57",
+          "#d7928e",
+          "#e3c1bf",
+          "#f6efef"
+        ]
+      },
+      "blanco": {
+        "role": "neutral",
+        "displayName": "Blanco",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5c5c5c",
+          "#787878",
+          "#949494",
+          "#b2b2b2",
+          "#d1d1d1",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Solo el H1 de la portada."
+      },
+      "headline": {
+        "displayName": "Título de sección",
+        "purpose": "H2 de cada sección; blanco sobre marino."
+      },
+      "title": {
+        "displayName": "Título de tarjeta",
+        "purpose": "H3 de tarjetas y servicios (1.15 a 2rem)."
+      },
+      "body": {
+        "displayName": "Cuerpo",
+        "purpose": "Texto corrido; bajadas en Tinta Suave a 46-56ch."
+      },
+      "label": {
+        "displayName": "Etiqueta",
+        "purpose": "Botones, píldoras y enlaces (700); etiquetas de formulario en 800 marino."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sombra",
+        "value": "0 18px 40px -24px rgba(15,45,74,.35)",
+        "purpose": "Tarjeta que flota sobre otra superficie (consulta, turnos)."
+      },
+      {
+        "name": "sombra-suave",
+        "value": "0 8px 24px -16px rgba(15,45,74,.3)",
+        "purpose": "Elementos chicos sobre celeste (píldora de estado)."
+      },
+      {
+        "name": "halo-boton",
+        "value": "0 10px 22px -12px rgba(26,95,158,.75)",
+        "purpose": "Debajo del botón primario."
+      },
+      {
+        "name": "cabecera-scroll",
+        "value": "0 6px 20px -14px rgba(15,45,74,.45)",
+        "purpose": "Encabezado pegajoso al hacer scroll."
+      },
+      {
+        "name": "barra-movil",
+        "value": "0 -8px 24px -16px rgba(15,45,74,.5)",
+        "purpose": "Barra fija inferior del celular."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Easing de botones, sombra del encabezado y entrada del estado."
+      },
+      {
+        "name": "estado-in",
+        "value": "translateY(6px) -> none, .6s",
+        "purpose": "Entrada de la píldora de estado; se anula con movimiento reducido."
+      },
+      {
+        "name": "color-state",
+        "value": ".15s-.2s",
+        "purpose": "Cambios de fondo, color y borde en hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "horario-apilado",
+        "value": "max-width: 519px"
+      },
+      {
+        "name": "pie-3-columnas",
+        "value": "700px"
+      },
+      {
+        "name": "escritorio",
+        "value": "960px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón primario",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal (WhatsApp, pedir turno): azul con texto blanco y halo.",
+      "html": "<button class=\"ds-btn-primario\"><svg viewBox=\"0 0 24 24\" width=\"21\" height=\"21\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z\"/></svg>Enviar por WhatsApp</button>",
+      "css": ".ds-btn-primario{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:50px;padding:.75rem 1.4rem;border:2px solid transparent;border-radius:999px;font-family:Manrope,system-ui,sans-serif;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .25s cubic-bezier(.16,1,.3,1);background:var(--azul,#1a5f9e);color:#fff;box-shadow:0 10px 22px -12px rgba(26,95,158,.75)} .ds-btn-primario:hover{background:var(--azul-hover,#134b7e)} .ds-btn-primario:active{transform:translateY(1px)} .ds-btn-primario:focus-visible{outline:3px solid #1a5f9e;outline-offset:3px}"
+    },
+    {
+      "name": "Botón claro",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Acción sobre fondo marino: blanco con texto marino.",
+      "html": "<div style=\"background:#0f2d4a;padding:24px;border-radius:24px\"><a class=\"ds-btn-claro\" href=\"#\">Cómo llegar</a></div>",
+      "css": ".ds-btn-claro{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:50px;padding:.75rem 1.4rem;border:2px solid transparent;border-radius:999px;font-family:Manrope,system-ui,sans-serif;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .25s cubic-bezier(.16,1,.3,1);background:#fff;color:#0f2d4a} .ds-btn-claro:hover{background:#eaf4fb} .ds-btn-claro:focus-visible{outline:3px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Botón borde claro",
+      "kind": "button",
+      "refersTo": "button-outline-light",
+      "description": "Acción secundaria sobre marino.",
+      "html": "<div style=\"background:#0f2d4a;padding:24px;border-radius:24px\"><a class=\"ds-btn-borde\" href=\"#\">Llamar al 0297 432-6435</a></div>",
+      "css": ".ds-btn-borde{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:50px;padding:.75rem 1.4rem;border:2px solid transparent;border-radius:999px;font-family:Manrope,system-ui,sans-serif;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s,transform .25s cubic-bezier(.16,1,.3,1);border-color:rgba(255,255,255,.7);color:#fff;background:transparent} .ds-btn-borde:hover{background:#fff;color:#0f2d4a} .ds-btn-borde:focus-visible{outline:3px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo con etiqueta arriba en 800 marino; foco azul con halo.",
+      "html": "<label class=\"ds-campo\"><span>¿Qué necesitás?</span><textarea rows=\"2\" placeholder=\"Ej.: ¿Tienen ibuprofeno 400? Tengo OSDE.\"></textarea></label>",
+      "css": ".ds-campo{display:grid;gap:6px;font-family:Manrope,system-ui,sans-serif;max-width:420px} .ds-campo span{font-weight:800;color:#0f2d4a} .ds-campo textarea{font:inherit;font-size:1.02rem;color:#12212f;background:#fff;border:1.5px solid #6f8aa0;border-radius:14px;padding:.75rem .95rem;min-height:58px;transition:border-color .2s,box-shadow .2s} .ds-campo textarea::placeholder{color:#5d6d7a} .ds-campo textarea:hover{border-color:#0f2d4a} .ds-campo textarea:focus-visible{outline:none;border-color:#1a5f9e;box-shadow:0 0 0 4px rgba(26,95,158,.2)}"
+    },
+    {
+      "name": "Chips de selección",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Radios en píldora para control, día y horario; seleccionado en marino.",
+      "html": "<div class=\"ds-chips\"><label class=\"ds-chip\"><input type=\"radio\" name=\"c\" checked><span>Presión arterial</span></label><label class=\"ds-chip\"><input type=\"radio\" name=\"c\"><span>Glucemia</span></label></div>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:8px;font-family:Manrope,system-ui,sans-serif} .ds-chip{position:relative} .ds-chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer} .ds-chip span{display:inline-flex;align-items:center;min-height:44px;padding:.4rem 1.05rem;border:1.5px solid #6f8aa0;border-radius:999px;background:#fff;font-weight:600;color:#12212f;transition:background-color .15s,color .15s,border-color .15s} .ds-chip input:hover+span{border-color:#0f2d4a} .ds-chip input:checked+span{background:#0f2d4a;border-color:#0f2d4a;color:#fff} .ds-chip input:focus-visible+span{outline:3px solid #1a5f9e;outline-offset:3px}"
+    },
+    {
+      "name": "Estado en vivo",
+      "kind": "custom",
+      "refersTo": "status-pill",
+      "description": "Píldora de abierto / cierra pronto / cerrado arriba del H1.",
+      "html": "<div style=\"background:#eaf4fb;padding:24px;border-radius:32px;display:grid;gap:10px;justify-items:start\"><p class=\"ds-estado\"><span class=\"ds-punto\"></span><b>Abierto</b><span>Cierra a las 20</span></p><p class=\"ds-estado ds-cerrado\"><span class=\"ds-punto\"></span><b>Cerrado</b><span>Abre a las 9</span></p></div>",
+      "css": ".ds-estado{margin:0;display:inline-flex;align-items:center;gap:4px 10px;padding:.45rem 1rem .45rem .8rem;background:#fff;border-radius:999px;box-shadow:0 8px 24px -16px rgba(15,45,74,.3);font-family:Manrope,system-ui,sans-serif;font-size:.98rem} .ds-punto{width:10px;height:10px;border-radius:50%;background:#1b7443} .ds-estado b{font-weight:800;color:#1b7443} .ds-estado span:last-child{font-weight:600;color:#12212f} .ds-cerrado .ds-punto{background:#b8322a} .ds-cerrado b{color:#b8322a}"
+    },
+    {
+      "name": "Tarjeta de servicios",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Tarjeta blanca con borde celeste y enlace de acción.",
+      "html": "<div class=\"ds-card\"><h3>Envíos a domicilio</h3><p>Te lo llevamos a Pueyrredón, Roca y 9 de Julio.</p><a href=\"#\">Consultá tu envío</a></div>",
+      "css": ".ds-card{max-width:420px;border-radius:24px;padding:28px;background:#fff;border:1.5px solid #d7e9f6;font-family:Manrope,system-ui,sans-serif} .ds-card h3{margin:0;font-size:1.15rem;font-weight:800;letter-spacing:-.015em;color:#0f2d4a} .ds-card p{margin:6px 0 0;color:#4a5a68} .ds-card a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#1a5f9e;text-underline-offset:.22em;text-decoration-thickness:1.5px} .ds-card a:focus-visible{outline:3px solid #1a5f9e;outline-offset:3px}"
+    },
+    {
+      "name": "Bloque marino con horario",
+      "kind": "card",
+      "refersTo": "block-navy",
+      "description": "Bloque de sección marino con filas de horario y la píldora Hoy.",
+      "html": "<div class=\"ds-navy\"><h2>Horario y ubicación</h2><dl><div class=\"hoy\"><dt>Lunes a viernes</dt><dd>9 a 12:30 y 15 a 20</dd></div><div><dt>Domingos</dt><dd>Cerrado</dd></div></dl></div>",
+      "css": ".ds-navy{background:#0f2d4a;color:#fff;border-radius:32px;padding:40px;font-family:Manrope,system-ui,sans-serif;max-width:560px} .ds-navy h2{margin:0;font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1.1} .ds-navy dl{margin:20px 0 0;display:grid;gap:4px} .ds-navy dl div{display:grid;grid-template-columns:1fr auto;gap:12px;padding:.7rem 1rem;border-radius:14px} .ds-navy dt{font-weight:700;color:#dbe8f3} .ds-navy dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums} .ds-navy .hoy{background:rgba(255,255,255,.12)} .ds-navy .hoy dt{color:#fff} .ds-navy .hoy dt::after{content:'Hoy';margin-left:.6em;padding:.1em .6em;border-radius:999px;background:#fff;color:#0f2d4a;font-size:.78rem;font-weight:800}"
+    },
+    {
+      "name": "Barra fija móvil",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Tres acciones fijas abajo en el celular; WhatsApp en azul.",
+      "html": "<nav class=\"ds-barra\"><a href=\"#\">WhatsApp</a><a href=\"#\">Llamar</a><a href=\"#\">Cómo llegar</a></nav>",
+      "css": ".ds-barra{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px 10px;background:rgba(255,255,255,.97);box-shadow:0 -8px 24px -16px rgba(15,45,74,.5);font-family:Manrope,system-ui,sans-serif;max-width:390px} .ds-barra a{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:14px;font-weight:700;font-size:.82rem;text-decoration:none;color:#0f2d4a;background:#eaf4fb} .ds-barra a:first-child{background:#1a5f9e;color:#fff} .ds-barra a:focus-visible{outline:3px solid #1a5f9e;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El mostrador en orden",
+    "overview": "La farmacia de barrio vista como una marca de salud seria: sobria, clara y cercana. Mucho blanco, el azul marino y el celeste del logo, y el contenido agrupado en bloques grandes de esquinas muy redondeadas que se leen como mostradores ordenados: cada bloque resuelve una sola cosa (consultar, encargar, pedir turno, llegar). Nada lúdico, nada de vidriera ni vinilos; el tono es de servicio profesional que habla de vos a vos.\n\nLa densidad es baja y respirada. La jerarquía se arma con una sola sans (Manrope) variando peso y tamaño, nunca con una segunda familia. La profundidad es suave: tres planos (blanco, celeste, marino) más sombras difusas teñidas de marino. La fotografía va grande, recortada con la misma esquina redondeada que los bloques, y el frente real del local se muestra tal cual.\n\nEl color de estado es funcional y escaso: verde abierto, ámbar cierra pronto, rojo cerrado o error. Fuera de eso, todo es marino, azul de acción y celeste.",
+    "keyCharacteristics": [
+      "Blanco dominante, bloques celeste y marino como superficies de sección.",
+      "Esquinas muy redondeadas (24 y 32px) en bloques y fotos; botones, chips y etiquetas en píldora.",
+      "Una sola familia, Manrope, con títulos en 800 y tracking negativo.",
+      "Sombras largas, difusas y teñidas de marino; nunca duras ni desplazadas.",
+      "Acción primaria siempre en azul (#1a5f9e) con texto blanco; WhatsApp es la acción protagonista."
+    ],
+    "rules": [
+      {
+        "name": "The Red Heart Rule",
+        "body": "El rojo del corazón del logo solo dice \"cerrado\" o \"hay un error\". Nunca decora, nunca es acción, nunca es acento.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Action Color Rule",
+        "body": "Toda acción primaria es azul con texto blanco. Sobre fondo marino la acción pasa a botón blanco con texto marino; no aparece un segundo color de acción.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Jerarquía por peso y tamaño dentro de Manrope. No se suma una segunda familia ni se usan versalitas, mayúsculas espaciadas o antetítulos sobre los títulos.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Hours Rule",
+        "body": "Los horarios usan cifras tabulares para que las columnas de horas se alineen.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Lift Rule",
+        "body": "Las sombras siempre tienen spread negativo y tinte marino: elevan sin dibujar borde. Ninguna sombra dura ni desplazada.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** usar azul (#1a5f9e) con texto blanco para toda acción primaria, y botón blanco con texto marino cuando la acción vive sobre marino.",
+      "**Do** agrupar cada tarea en un bloque redondeado (32px sección, 24px tarjeta) sobre blanco, celeste o marino.",
+      "**Do** recortar las fotos con la esquina de su contenedor y mostrar el frente real del local tal cual.",
+      "**Do** mantener una sola familia, Manrope, con títulos en 800 y tracking negativo.",
+      "**Do** escribir en voseo rioplatense, directo y de servicio (\"Preguntá antes de venir\", \"Consultá tu envío\").",
+      "**Do** respetar 44px de área mínima táctil y el foco visible de 3px."
+    ],
+    "donts": [
+      "**Don't** usar el rojo fuera de \"cerrado\" y errores.",
+      "**Don't** sumar recursos lúdicos: vinilos, ilustraciones infantiles, colores de vidriera o el mundo verde azulado y amarillo descartado.",
+      "**Don't** poner antetítulos, versalitas espaciadas o una segunda familia tipográfica.",
+      "**Don't** usar sombras duras, negras o desplazadas; solo las difusas teñidas de marino.",
+      "**Don't** inventar métricas, testimonios o sellos de confianza."
+    ]
+  }
+}
