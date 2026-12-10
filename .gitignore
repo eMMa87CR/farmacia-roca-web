@@ -4,3 +4,7 @@ Thumbs.db
 *.log
 .env
 .env.*
+
+# Impeccable: archivos locales
+.claude/settings.local.json
+.impeccable/config.local.json
